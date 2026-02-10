@@ -1,0 +1,120 @@
+* {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: #262626;
+}
+
+.header__container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  background: #181818;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  border-radius: 0px 0px 10px 10px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  gap: 30px;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  padding: 0 20px;
+  padding-top: 20px;
+  align-items: center;
+  padding-bottom: 20px;
+}
+
+.header__search-box {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 400px;
+  border: 2px solid #a50808;
+  border-radius: 10px;
+}
+
+.header__search-input {
+  border: none;
+  background: transparent;
+  padding: 10px;
+  width: 400px;
+}
+.header__search-input::-webkit-input-placeholder {
+  color: #ff0000;
+  font-family: "DM Sans", sans-serif;
+  font-size: 20px;
+}
+.header__search-input::-moz-placeholder {
+  color: #ff0000;
+  font-family: "DM Sans", sans-serif;
+  font-size: 20px;
+}
+.header__search-input:-ms-input-placeholder {
+  color: #ff0000;
+  font-family: "DM Sans", sans-serif;
+  font-size: 20px;
+}
+.header__search-input::-ms-input-placeholder {
+  color: #ff0000;
+  font-family: "DM Sans", sans-serif;
+  font-size: 20px;
+}
+.header__search-input::placeholder {
+  color: #ff0000;
+  font-family: "DM Sans", sans-serif;
+  font-size: 20px;
+}
+
+.header__search-icon {
+  color: #ff0000;
+  width: 20px;
+  height: 20px;
+  width: 50px;
+}
+
+.header__nav {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 40px;
+}
+
+.header__nav-link {
+  text-decoration: none;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.header__nav-icon {
+  color: #ffffff;
+  -webkit-transition: 0.7s;
+  transition: 0.7s;
+}
+.header__nav-icon:hover {
+  color: #ff0000;
+}/*# sourceMappingURL=main.css.map */
