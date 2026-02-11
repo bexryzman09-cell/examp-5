@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+
+<body>
+    <main class="auth">
+        <section class="auth__section">
+            <div class="container auth__container">
+                <div class="auth__card">
+
+                    <h1 class="auth__logo">Ozom ID</h1>
+
+                    <div class="auth__header">
+                        <h2 class="auth__title">Введите номер телефона</h2>
+                        <p class="auth__description">
+                            Мы отправим код или позвоним. Отвечать
+                            на звонок не нужно. Код может прийти на
+                            почту или в СМС
+                        </p>
+                    </div>
+  
+                    <form class="auth__form" method="post">
+
+                        <label class="auth__phone-field">
+                            <select class="auth__select" name="country-code" id="country-code">
+
+                                <option value="+998">🇺🇿 +998 (Узбекистан)</option>
+                                <option value="+7">🇷🇺 +7 (Россия)</option>
+                                <option value="+1">🇺🇸 +1 (США / Канада)</option>
+                                <option value="+44">🇬🇧 +44 (Великобритания)</option>
+                                <option value="+49">🇩🇪 +49 (Германия)</option>
+                                <option value="+33">🇫🇷 +33 (Франция)</option>
+                                <option value="+39">🇮🇹 +39 (Италия)</option>
+                                <option value="+34">🇪🇸 +34 (Испания)</option>
+                                <option value="+90">🇹🇷 +90 (Турция)</option>
+                                <option value="+82">🇰🇷 +82 (Южная Корея)</option>
+                                <option value="+81">🇯🇵 +81 (Япония)</option>
+                                <option value="+86">🇨🇳 +86 (Китай)</option>
+                                <option value="+91">🇮🇳 +91 (Индия)</option>
+                                <option value="+92">🇵🇰 +92 (Пакистан)</option>
+                                <option value="+93">🇦🇫 +93 (Афганистан)</option>
+                                <option value="+380">🇺🇦 +380 (Украина)</option>
+                                <option value="+375">🇧🇾 +375 (Беларусь)</option>
+                                <option value="+48">🇵🇱 +48 (Польша)</option>
+                                <option value="+31">🇳🇱 +31 (Нидерланды)</option>
+                                <option value="+41">🇨🇭 +41 (Швейцария)</option>
+                                <option value="+46">🇸🇪 +46 (Швеция)</option>
+                                <option value="+47">🇳🇴 +47 (Норвегия)</option>
+                                <option value="+45">🇩🇰 +45 (Дания)</option>
+                                <option value="+971">🇦🇪 +971 (ОАЭ)</option>
+                                <option value="+966">🇸🇦 +966 (Саудовская Аравия)</option>
+                                <option value="+974">🇶🇦 +974 (Катар)</option>
+                                <option value="+20">🇪🇬 +20 (Египет)</option>
+                                <option value="+27">🇿🇦 +27 (ЮАР)</option>
+                                <option value="+55">🇧🇷 +55 (Бразилия)</option>
+                                <option value="+52">🇲🇽 +52 (Мексика)</option>
+                                <option value="+61">🇦🇺 +61 (Австралия)</option>
+
+                            </select>
+
+                            <input class="auth__input" type="tel" placeholder="99 999 9999" required>
+                        </label>
+
+                        <button class="auth__button" type="submit">
+                            Войти
+                        </button>
+
+                    </form>
+
+                    <h3 class="auth__divider">или</h3>
+
+                    <div class="auth__links">
+                        <a class="auth__link auth__link--apple" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 56 56">
+                                <title>Logo-apple SVG Icon</title>
+                                <path fill="currentColor"
+                                    d="M41.937 29.513c.07 7.552 6.625 10.065 6.698 10.097c-.056.178-1.047 3.582-3.454 7.098c-2.08 3.04-4.238 6.07-7.64 6.132c-3.34.061-4.415-1.982-8.235-1.982c-3.82 0-5.013 1.92-8.177 2.043c-3.282.125-5.782-3.287-7.88-6.316c-4.285-6.196-7.56-17.508-3.162-25.144c2.184-3.792 6.089-6.193 10.326-6.254c3.223-.062 6.266 2.168 8.236 2.168c1.97 0 5.667-2.682 9.554-2.288c1.627.068 6.194.657 9.127 4.95c-.236.147-5.45 3.182-5.393 9.496m-6.28-18.545C37.4 8.858 38.573 5.922 38.253 3c-2.512.101-5.55 1.674-7.352 3.782c-1.614 1.867-3.029 4.856-2.647 7.72c2.8.216 5.66-1.423 7.403-3.534" />
+                            </svg>
+                            Вход с Apple
+                        </a>
+                        <a class="auth__link auth__link--help" href="#">
+                            Не могу войти
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>

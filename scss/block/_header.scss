@@ -1,7 +1,5 @@
-// .container {}
-
-.header__container {
-    max-width: 1200px;
+.container {
+    max-width: 1240px;
     width: 100%;
     margin: 0 auto;
     padding: 0 20px;
@@ -9,28 +7,41 @@
 }
 
 .header {
+    margin-top: 100px;
+    position: relative;
+}
+
+.header__div {
     display: flex;
-    background: #181818;
+    background: #e33630;
     align-items: center;
     border-radius: 0px 0px 10px 10px;
-    position: sticky;
+    position: fixed;
     top: 0;
-    z-index: 100;
+    width: 1200px;
+    z-index: 9999;
     gap: 30px;
     justify-content: space-between;
     padding: 0 20px;
     padding-top: 20px;
     align-items: center;
     padding-bottom: 20px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
 }
 
-//  .header__logo {}
+.header__logo {
+    color: #ffffff;
+    font-family: "DM Sans", sans-serif;
+}
 
 .header__search-box {
     display: flex;
     align-items: center;
-    width: 400px;
-    border: 2px solid #a50808;
+    width: 500px;
+    padding: 5px;
+    background: #ffffff;
     border-radius: 10px;
 }
 
@@ -38,19 +49,20 @@
     border: none;
     background: transparent;
     padding: 10px;
-    width: 400px;
-    
+    width: 500px;
+    outline: none;
+
     &::placeholder {
-        color: #ff0000;
-         font-family: "DM Sans", sans-serif;
-         font-size: 20px;
-        
+        color: #000000;
+        font-family: "DM Sans", sans-serif;
+        font-size: 20px;
+
     }
 }
 
 
 .header__search-icon {
-    color: #ff0000;
+    color: #000000;
     width: 20px;
     height: 20px;
     width: 50px;
@@ -80,7 +92,109 @@
     transition: 0.7s;
 
     &:hover {
-        color: #ff0000;
+        transform: scale(1.07);
+
+
 
     }
+}
+
+
+
+
+.header__btn--sale {
+    background: #e33630;
+    border: none;
+    padding: 7px;
+    font-family: "DM Sans", sans-serif;
+    border-radius: 8px;
+    color: #ffffff;
+    font-weight: 800;
+    transition: 0.7s;
+    margin-right: 8px;
+
+    &:hover {
+        transform: scale(1.08);
+
+    }
+}
+
+.header__btn--hot {
+    background: #f0eded;
+    border: none;
+    padding: 7px;
+    border-radius: 8px;
+    color: #e33630;
+    font-weight: 800;
+    transition: 0.7s;
+    margin-right: 8px;
+
+    &:hover {
+        transform: scale(1.08);
+
+    }
+}
+
+.header__btn--top {
+    background: #f0eded;
+    border: none;
+    padding: 7px;
+    border-radius: 8px;
+    font-weight: 800;
+    transition: 0.7s;
+    color: #e33630;
+
+    &:hover {
+        transform: scale(1.08);
+
+    }
+}
+
+@media only screen and (min-width:320px) {
+
+    .header__btn--sale,
+    .header__btn--hot,
+    .header__btn--top {
+        display: none;
+    }
+
+    .header__div {
+        width: 320px;
+        flex-wrap: wrap;
+
+    }
+
+    .header__logo {
+        display: none;
+    }
+
+    .header__search-box {
+        width: 290px;
+    }
+
+    .header__search-input {
+        width: 200px;
+    }
+
+    .header__nav {
+        position: fixed;
+        bottom: 0;
+        z-index: 100;
+        background: #e33630;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        width: 300px;
+    }
+
+    .header__nav-icon {
+        width: 20px;
+    }
+    .hero__rating-value{
+        font-size: 10px;
+    }
+    
 }
