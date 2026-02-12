@@ -1,0 +1,103 @@
+// .likes {}
+
+.likes__container {
+    max-width: 1240px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.likes__title {
+    padding: 20px 0px;
+   
+}
+
+.likes__filters {
+    padding: 40px;
+    border-radius: 10px;
+    width: 220px;
+    padding-bottom: 30px;
+    background: #f0eded;
+     max-height: 300px;
+}
+
+// .likes__catalog {}
+
+.likes__catalog-summary {
+    padding-bottom: 30px;
+}
+
+// .likes__catalog-item {}
+
+//  
+
+.likes__checkbox-item {
+    display: flex;
+    gap: 10px;
+    padding-bottom: 20px;
+}
+
+.likes__checkbox-label {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.likes__checkbox {
+    min-width: 15px;
+
+}
+
+// .likes__sort {}
+
+
+.likes__select {
+    width: 200px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #fff;
+    border: 1px solid #e33630;
+    color: #e33630;
+
+}
+
+.likes__div {
+    display: flex;
+    
+}
+.likes__div--list{
+
+}
+
+.likes__items {}
+
+// .likes__item {}
+
+// .likes__image {}
+
+// .likes__content {}
+
+// .likes__price {}
+
+// .likes__price-current {}
+
+// .likes__price-old {}
+
+// .likes__discount {}
+
+// .likes__info {}
+
+// .likes__rating {}
+
+// .likes__rating-icon {}
+
+// .likes__rating-value {}
+
+// .likes__reviews {}
+
+// .likes__reviews-icon {}
+
+// .likes__reviews-count {}
+
+// .likes__btn {}
+
+// .likes__btn-icon {}

@@ -18,9 +18,9 @@
     border-radius: 0px 0px 10px 10px;
     position: fixed;
     top: 0;
-    width: 1200px;
+    max-width: 1200px;
     z-index: 9999;
-    gap: 30px;
+    gap: 80px;
     justify-content: space-between;
     padding: 0 20px;
     padding-top: 20px;
@@ -29,11 +29,14 @@
     left: 0;
     right: 0;
     margin: 0 auto;
+    min-width: 280px;
+    width: 100%;
 }
 
 .header__logo {
     color: #ffffff;
     font-family: "DM Sans", sans-serif;
+
 }
 
 .header__search-box {
@@ -74,7 +77,11 @@
 
     display: flex;
     align-items: center;
+    justify-content: end;
     gap: 40px;
+    max-width: 1200px;
+    min-width: 285px;
+    width: 100%;
 
 }
 
@@ -159,8 +166,9 @@
     }
 
     .header__div {
-        width: 320px;
-        flex-wrap: wrap;
+        min-width: 280px;
+        width: 100%;
+
 
     }
 
@@ -169,32 +177,62 @@
     }
 
     .header__search-box {
-        width: 290px;
+        max-width: 500px;
+        width: 100%;
     }
 
     .header__search-input {
-        width: 200px;
+        width: 100%;
     }
 
     .header__nav {
-        position: fixed;
-        bottom: 0;
-        z-index: 100;
-        background: #e33630;
-        left: 0;
-        right: 0;
-        margin: 0 auto;
-        align-items: center;
-        display: flex;
-        justify-content: center;
-        width: 300px;
+        display: none;
     }
 
     .header__nav-icon {
         width: 20px;
     }
-    .hero__rating-value{
+
+    .hero__rating-value {
         font-size: 10px;
     }
-    
+
+}
+
+@media only screen and (min-width:651px) {
+    .header__logo {
+        display: block;
+    }
+}
+
+@media only screen and (min-width:900px) {
+
+    .header__btn--sale,
+    .header__btn--hot,
+    .header__btn--top {
+        display: block;
+
+    }
+
+    .header__actions {
+        display: flex;
+    }
+
+    .header__nav {
+        display: block;
+        display: flex;
+
+    }
+
+    .header__nav-icon {
+        width: 30px;
+    }
+
+    .header__div {
+        display: flex;
+        gap: 80px;
+    }
+
+
+
 }

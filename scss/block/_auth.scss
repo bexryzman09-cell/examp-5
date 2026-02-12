@@ -1,148 +1,146 @@
-
-
-
-.auth{
+.auth {
     height: 100vh;
 }
-  .auth__section {
+
+.auth__section {
     padding: 50px 0;
     height: 100%;
     background-color: #e336305a;
-   background-size: cover;
-    
-  }
+    background-size: cover;
 
- // .container {}
+}
 
- .auth__container {
-     max-width: 450px;
-     padding: 0px 512px;
-     width: 100%;
-     margin: 0 auto;
-     align-items: center;
-     justify-content: center;
-     display: flex;
-     background-image: url(/imges/);
- }
+// .container {}
 
- .auth__card {
-     min-width: 450px;
-     margin-bottom: 30px;
-     background: #e33630;
-     padding:  10px 30px;
-     border-radius: 5px;
+.auth__container {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-image: url(/imges/);
+}
 
- }
+.auth__card {
+    padding-top: 30px;
+    margin-bottom: 30px;
+    background: #e33630;
+    padding: 10px 30px;
+    border-radius: 5px;
+    padding: 20px 10px;
+    min-width: 285px;
+    width: 100%;
+    max-width: 500px;
+}
 
- .auth__logo {
-     padding-bottom: 50px;
-     font-family: "DM Sans", sans-serif;
-     color: #ffffff;
+.auth__logo {
+    padding-bottom: 50px;
+    font-family: "DM Sans", sans-serif;
+    color: #ffffff;
 
- }
+}
 
- // .auth__header {}
+// .auth__header {}
 
- .auth__title {
-     font-family: "DM Sans", sans-serif;
-     padding-bottom: 10px;
- }
+.auth__title {
+    font-family: "DM Sans", sans-serif;
+    padding-bottom: 10px;
+}
 
- .auth__description {
-     padding-bottom: 40px;
-     font-size: 20px;
- }
+.auth__description {
+    padding-bottom: 40px;
+    font-size: 20px;
+}
 
- .auth__form {
-     justify-content: center;
-     display: flex;
-     align-items: center;
-     flex-direction: column;
- }
+.auth__form {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
 
- .auth__phone-field {
-     display: flex;
-     padding-bottom: 20px;
-     border-radius: 10px;
+.auth__phone-field {
+    display: flex;
+    padding-bottom: 20px;
+    border-radius: 10px;
 
- }
+}
 
- .auth__select {
-     border: none;
-     width: 110px;
-     padding: 20px;
-     border-radius: 10px 0 0 10px;
- }
+.auth__select {
+    border: none;
+    width: 110px;
+    padding: 20px;
+    border-radius: 10px 0 0 10px;
+}
 
- .auth__input {
-     border: none;
-     border-radius: 0 10px 10px 0;
- }
+.auth__input {
+    border: none;
+    outline: none;
+    border-radius: 0 10px 10px 0;
+}
 
- .auth__button {
-     width: 240px;
-     padding: 10px;
-     border-radius: 40px;
-     border: none;
-     background: #ffffff;
-     color: #e33630;
-     font-size: 16px;
-     font-family: "DM Sans", sans-serif;
-     font-weight: 700;
-     transition: 0.8s;
+.auth__button {
+    width: 240px;
+    padding: 10px;
+    border-radius: 40px;
+    border: none;
+    background: #ffffff;
+    color: #e33630;
+    font-size: 16px;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    transition: 0.8s;
 
-     &:hover {
-         transform: scale(1.09);
-     }
+    &:hover {
+        transform: scale(1.09);
+    }
 
- }
+}
 
- .auth__divider {
-     text-align: center;
-     padding-top: 20px;
-     padding-bottom: 20px;
-     color: #ffffff;
- }
+.auth__divider {
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: #ffffff;
+}
 
- .auth__links {
-     flex-direction: column;
-     align-items: center;
-     display: flex;
+.auth__links {
+    flex-direction: column;
+    align-items: center;
+    display: flex;
 
- }
+}
 
- .auth__link {
-     text-decoration: none;
+.auth__link {
+    text-decoration: none;
 
- }
+}
 
- .auth__link--apple {
-     width: 240px;
-     display: flex;
-     gap: 10px;
-     align-items: center;
-     padding: 14px;
-     border-radius: 10px;
-     border: none;
-     background: #000000;
-     color: #ffffff;
-     font-size: 16px;
-     font-family: "DM Sans", sans-serif;
-     font-weight: 700;
-     transition: 0.7s;
+.auth__link--apple {
+    width: 240px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    background: #000000;
+    color: #ffffff;
+    font-size: 16px;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    transition: 0.7s;
 
-     &:hover {
-         transform: scale(1.09);
-     }
+    &:hover {
+        transform: scale(1.09);
+    }
 
- }
+}
 
- .auth__link--help {
-     color: #ffffff;
-     padding-top: 20px;
-     transition: 0.7s;
+.auth__link--help {
+    color: #ffffff;
+    padding-top: 20px;
+    transition: 0.7s;
 
-     &:hover {
-         color: #000;
-     }
- }
+    &:hover {
+        color: #000;
+    }
+}

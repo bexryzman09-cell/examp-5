@@ -8,21 +8,29 @@
     border-radius: 20px;
     margin-top: 30px;
     list-style: none;
-    width: 1200px;
+    max-width: 1200px;
     background: #f0eded;
     padding: 50px 50px;
     display: flex;
     gap: 30px;
     padding: 40px 30px;
     flex-wrap: wrap;
+    min-width: 290px;
+    width: 100%;
 }
 
 .hero__item {
     flex-direction: column;
+    max-width: 205px;
+    min-width: 100px;
+    width: 100%;
+
 }
 
 .hero__image {
     border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
 }
 
 // .hero__content {}
@@ -54,9 +62,14 @@
     }
 }
 
+.hero__device {
+    display: none;
+}
+
 .hero__info {
     display: flex;
     gap: 10px;
+    padding-bottom: 10px;
 }
 
 .hero__rating {
@@ -82,53 +95,78 @@
 //  }
 
 .hero__reviews-count {
-    font-size: 15px;
+    font-size: 20px;
     font-family: "DM Sans", sans-serif;
 }
 
 .hero__img {
     border-radius: 20px;
     margin-top: 20px;
+    max-width: 1200px;
+    min-width: 285px;
+    width: 100%;
+
+}
+
+.hero__btn {
+    max-width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #ff0000;
+    border: none;
+    border-radius: 10px;
+    color: #ffffff;
+    cursor: pointer;
+    min-width: 110px;
+    width: 100%;
 }
 
 @media only screen and (min-width:320px) {
 
     .hero__list {
         display: flex;
-        align-items: center;
-        justify-content: center;
         flex-wrap: wrap;
-        width: 320px;
+        justify-content: center;
         padding: 0;
-        margin: 0 auto;
+        padding: 20px 10px;
     }
 
     .hero__image {
-        width: 100px;
-        height: 200px;
+        width: 100%;
     }
 
     .hero__title {
-        font-size: 15px;
+        font-size: 20px;
     }
 
     .hero__price-current {
-        font-size: 17px;
+        font-size: 20px;
     }
 
     .hero__reviews-count {
         font-size: 10px;
+
     }
 
     .hero__price-old {
-        font-size: 10px;
+        font-size: 15px;
     }
 
     .hero__img {
-        width: 320px;
+
         height: 70px;
         margin: 0px auto;
         display: flex;
         padding: 10px;
+
+    }
+
+    .hero__discount {
+        font-size: 14px;
+    }
+    .hero__rating-value{
+        font-size: 12px;
     }
 }
