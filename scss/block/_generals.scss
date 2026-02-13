@@ -6,12 +6,70 @@
 
 body {
     font-family: "DM Sans", sans-serif;
-    background: #ffffff;    
+    background: #ffffff;
     //  padding-top: 100px;
 
 }
-// @media only screen and (max-width:320px) {
-//     body{
-//         flex-wrap: wrap;
-//     }
-// }
+
+@media only screen and (max-width:319px) {
+
+    .basket__empty {
+        display: none
+    }
+
+    .header {
+        display: none;
+    }
+
+    .footer {
+        display: none;
+    }
+
+    .basket__device-warning {
+        display: block;
+        font-size: 25px;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        padding-top: 60px;
+
+    }
+
+    .hero__device-warning {
+        display: block;
+        font-size: 25px;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        padding-top: 60px;
+
+    }
+
+    .hero {
+        display: none;
+    }
+
+    .likes__device-warning {
+        display: block;
+        font-size: 25px;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        padding-top: 60px;
+    }
+    .likes{
+        display: none;
+    }
+    .auth{
+        display: none;
+    }
+    .auth__device-warning {
+        display: block;
+        color: #000;
+        font-size: 25px;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        padding-top: 60px;
+    }
+}

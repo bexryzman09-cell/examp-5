@@ -20,7 +20,6 @@
     top: 0;
     max-width: 1200px;
     z-index: 9999;
-    gap: 80px;
     justify-content: space-between;
     padding: 0 20px;
     padding-top: 20px;
@@ -32,9 +31,11 @@
     min-width: 280px;
     width: 100%;
 }
-.header__link{
+
+.header__link {
     text-decoration: none;
 }
+
 .header__logo {
     color: #ffffff;
     font-family: "DM Sans", sans-serif;
@@ -179,12 +180,18 @@
     }
 
     .header__search-box {
+        display: flex;
         max-width: 500px;
         width: 100%;
+        align-items: center;
+        justify-content: center;
+        
+        
     }
 
     .header__search-input {
         width: 100%;
+
     }
 
     .header__nav {

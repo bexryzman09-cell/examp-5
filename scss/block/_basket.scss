@@ -1,0 +1,100 @@
+// .basket__empty {}
+
+
+.basket__device-warning {
+    display: none;
+}
+
+.basket__title {
+    font-size: 40px;
+    font-weight: 600;
+    color: #000000;
+    padding-bottom: 40px;
+}
+
+.basket__text {
+    font-size: 20px;
+    font-weight: 600;
+    padding-bottom: 44px;
+}
+
+.basket__button {
+    max-width: 200px;
+    min-width: 100px;
+    width: 100%;
+    border-radius: 15px;
+    border: none;
+    background: #ff0000;
+    color: #fff;
+    padding: 10px 0;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.7s;
+
+    &:hover {
+        transform: scale(1.06);
+    }
+}
+
+.basket__nav-icon {
+    width: 20px;
+    height: 20px;
+}
+
+@media only screen and (min-width:320px) {
+    .basket__title {
+        font-size: 30px;
+    }
+
+    .basket__text {
+        font-size: 12px;
+    }
+
+}
+
+@media only screen and (min-width:420px) {
+    .basket__title {
+        font-size: 35px;
+    }
+
+    .basket__text {
+        font-size: 15px;
+    }
+
+}
+
+@media only screen and (min-width:600px) {
+    .basket__title {
+        font-size: 40px;
+    }
+
+    .basket__text {
+        font-size: 20px;
+    }
+
+}
+
+@media only screen and (max-width:319px) {
+
+    .basket__empty{
+        display: none
+    }
+    .header{
+        display: none;
+    }
+    .footer{
+        display: none;
+    }
+    .basket__device-warning{
+        display: block;
+        font-size: 25px;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        padding-top: 60px;
+
+    }
+    
+}

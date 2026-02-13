@@ -5,12 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="/css/main.css"> 
-</head> 
+    <link rel="stylesheet" href="/css/main.css">
+</head>
 
 <body>
     <main class="">
-        <section class="auth__section">
+        <h1 class="auth__device-warning">Ваше устройство не подходит нашему сайту <svg
+                xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 24 24">
+                <title>Bxs-error SVG Icon</title>
+                <path
+                    d="M12.884 2.532c-.346-.654-1.422-.654-1.768 0l-9 17A.999.999 0 0 0 3 21h18a.998.998 0 0 0 .883-1.467L12.884 2.532zM13 18h-2v-2h2v2zm-2-4V9h2l.001 5H11z"
+                    fill="currentColor" />
+            </svg></h1>
+        <section class="auth">
             <div class="container auth__container">
                 <div class="auth__card">
 
@@ -19,10 +26,11 @@
                     <div class="auth__header">
                         <h2 class="auth__title">Введите номер телефона</h2>
                         <p class="auth__description">
-                            Мы отправим код или позвоним. Отвечать  на звонок не нужно. Код может прийти на почту или в СМС
+                            Мы отправим код или позвоним. Отвечать на звонок не нужно. Код может прийти на почту или в
+                            СМС
                         </p>
                     </div>
-  
+
                     <form class="auth__form" method="post">
 
                         <label class="auth__phone-field">
@@ -84,7 +92,7 @@
                         </a>
                         <a class="auth__link auth__link--help" href="#">
                             Не могу войти
-                        </a> 
+                        </a>
                     </div>
 
                 </div>

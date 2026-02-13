@@ -1,0 +1,42 @@
+// .catalog {}
+
+// .catalog__section {}
+
+
+
+
+.catalog__list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 20px 0px;
+    align-items: start;
+
+}
+
+.catalog__item {
+    display: flex;
+    gap: 10px;
+    padding: 10px 20px;
+    background: #f0eded;
+    transition: 0.7s;
+
+    &:hover {
+        transform: scale(1.07);
+    }
+}
+
+.catalog__icon {
+    color: #5b5959;
+    transition: 0.7s;
+
+    &:hover {
+        color: #000;
+    }
+}
+
+.catalog__title {
+    font-size: 20px;
+    color: #5b5959;
+}

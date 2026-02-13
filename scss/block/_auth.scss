@@ -20,7 +20,7 @@
 }
 
 .auth__card {
-    padding-top: 30px;
+    margin-top: 40px;
     margin-bottom: 30px;
     background: #e33630;
     padding: 10px 30px;
@@ -143,4 +143,7 @@
     &:hover {
         color: #000;
     }
+}
+.auth__device-warning{
+    display: none
 }
